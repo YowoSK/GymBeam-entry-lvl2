@@ -6,6 +6,7 @@ if (!API_KEY) {
   throw new Error('Missing GYMBEAM_API_KEY environment variable');
 }
 
+
 export const BASE = 'https://api.gymbeam.io/case-study-picking-optimization';
 
 export async function fetchPositions(productId: string): Promise<Position[]> {
