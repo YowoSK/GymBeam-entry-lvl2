@@ -14,3 +14,5 @@ export async function fetchPositions(productId: string): Promise<Position[]> {
   const res = await axios.get<Position[]>(url, { headers: { 'x-api-key': API_KEY } });
   return res.data ?? [];
 }
+
+
